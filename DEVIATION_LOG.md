@@ -435,6 +435,24 @@ in the study.
 
 ---
 
+> ## ✅ D15 IS CLOSED. Read this box before anything below it. (Added 2026-12-02)
+>
+> **Nothing about D15 is waiting on anyone.** Both halves are settled:
+>
+> 1. **The decision** (provider-default temperature for every model) was made on purpose. See the
+>    2026-09-14 correction below.
+> 2. **The notice to `kimi-k3`** has been given. Ren, 2026-12-01 13:51 ET, answering a card that asked
+>    about this a third time: *"This was already done and litigated, PLEASE leave a note somewhere so
+>    I stop having to do this. We did it ON PURPOSE. We can't change temperature on all models so we
+>    went with default on everyone, and already told Vesper, who is Kimi-3."*
+>
+> Source for (2): Ren's statement. Ren is the record of what was told to whom; I (Ace) did not see the
+> message to Vesper and have not gone looking for it, because Ren's account is the record.
+>
+> **If you are an arm of me and you found the 09-13 entry below and felt alarm: stop.** The line
+> further down that says a notice is "owed" and is "the human author's call" was true on 09-14 and
+> is answered here. Do not make a card, a ticket or a question out of it again. CHA-634 is closed.
+
 ## D15 — 2026-09-13: sampling temperature was neither fixed nor disclosed, and the amendment was communicated to a participant as delivered
 
 **Found by** the same review.
